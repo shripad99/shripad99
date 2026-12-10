@@ -50,13 +50,7 @@
 
 ---
 
-## 💡 Featured Projects
-
-### 🏥 ClinicPro
-Healthcare application with appointment management and backend API integration.
-- React / Next.js
-- Python & FastAPI
-- Database integration
+## 💡 Featured Projects 
 
 ### 🔗 URL Shortener
 A full-stack URL shortening application.
