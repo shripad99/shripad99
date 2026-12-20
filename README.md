@@ -98,13 +98,14 @@ A notes management application with authentication and CRUD functionality.
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/shripad99/shripad99/output/github-contribution-grid-snake-dark.svg" />
+      srcset="https://raw.githubusercontent.com/shripad99/shripad99/output/github-snake-dark.svg" />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/shripad99/shripad99/output/github-contribution-grid-snake.svg" />
+      srcset="https://raw.githubusercontent.com/shripad99/shripad99/output/github-snake.svg" />
     <img
       alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/shripad99/shripad99/output/github-contribution-grid-snake.svg" />
+      src="https://raw.githubusercontent.com/shripad99/shripad99/output/github-snake.svg"
+      width="100%" />
   </picture>
 </p>
 
