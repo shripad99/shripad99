@@ -3,7 +3,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "20 4 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -17,15 +17,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
+      - name: Generate Snake
+        uses: ArthurLobopro/snk/svg-only@v0
         with:
           github_user_name: shripad99
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=blue&hide_stack=true&dot_shape=square-rounded&speed=normal
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=blue&hide_stack=true&dot_shape=square-rounded&speed=normal
 
-      - name: Push to Output Branch
+      - name: Publish SVG
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
