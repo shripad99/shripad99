@@ -109,8 +109,6 @@ A notes management application with authentication and CRUD functionality.
 </p>
 
 
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
