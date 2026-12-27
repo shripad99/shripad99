@@ -82,14 +82,24 @@ A notes management application with authentication and CRUD functionality.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shripad99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shripad99&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=shripad99&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+  />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shripad99&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shripad99&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://streak-stats.demolab.com?user=shripad99&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
-
 ---
 
 ## 🐍 Contribution Activity
